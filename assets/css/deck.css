@@ -402,3 +402,7 @@ body.presenter { overflow: hidden; background: #0c0d0f; color: #e8e9ee; font-fam
 .stage .offer .vp { margin: auto 0; }
 .stage .offer { justify-content: center; }
 .stage .offer .vp-text { max-width: none; text-align: center; text-wrap: balance; }
+.vp-brand { display: flex; align-items: center; justify-content: center; gap: 22px; margin-bottom: 70px; }
+.vp-brand .mark-svg { width: 96px; height: 96px; }
+.vp-brand b { font: 900 76px/1 var(--f-display); letter-spacing: -0.035em; color: var(--ink); }
+.stage .offer .vp-part { background: var(--lime); padding: 0 0.14em; }
