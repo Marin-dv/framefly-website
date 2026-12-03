@@ -415,3 +415,4 @@ body.presenter { overflow: hidden; background: #0c0d0f; color: #e8e9ee; font-fam
 .stage .offer .vp-text { max-width: 1100px; margin: 0 auto; text-align: center; font-size: 78px; line-height: 1.14; text-wrap: balance; }
 .vp-how { margin: 40px 0 0; font: 500 40px/1.4 var(--f-display); letter-spacing: -0.02em; color: var(--ink); }
 .vp-how strong { font-weight: 900; }
+.stage .plans3 { margin-top: auto; margin-bottom: auto; }
