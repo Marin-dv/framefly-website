@@ -369,3 +369,17 @@ body.presenter { overflow: hidden; background: #0c0d0f; color: #e8e9ee; font-fam
 .stage .slide, .stage .slide.on, .stage .slide.past { transition: none; transform: none; }
 .s-top, .demo-bar .slate { visibility: hidden; }  /* hidden, not removed: the layouts keep their place */
 .hint { display: none; }
+
+/* ───────── Diagrams, rendered with Mermaid (assets/img/pitch) ───────── */
+.dg { display: block; min-width: 0; min-height: 0; object-fit: contain; }
+.stage .loop-wrap { display: flex; flex-direction: column; gap: 22px; margin-top: 20px; }
+.dg-loop { width: 100%; height: 220px; }
+.stage .loop-wrap .loop-side { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 40px; align-items: start; }
+.dg-map { width: 900px; height: 540px; }
+.dg-market { width: 380px; height: 500px; }
+.dg-road { width: 100%; height: 420px; margin-bottom: 14px; }
+.target { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin: auto 0; }
+.target > div { padding: 38px 34px; border-radius: 24px; background: rgba(255, 255, 255, 0.06); }
+.stage .target h3 { font-size: 38px; color: var(--lime); }
+.target p { margin-top: 18px; font: 400 26px/1.4 var(--f-sans); color: #d6d7de; }
+.dg-road { height: 300px; margin: auto 0; }
