@@ -433,3 +433,15 @@ body.presenter { overflow: hidden; background: #0c0d0f; color: #e8e9ee; font-fam
 .stage .vars .cap-block { font-size: 29px; }
 .stage .vars .cap-subtitle .t { -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .stage .vars .vf-hook { background: none; box-shadow: none; padding: 0; }
+.stage .variants { padding-bottom: 70px; }
+.vars figure, .vars img { width: 270px; }
+.vars img { height: 480px; }
+.stage .vars .vf-hook { font-size: 31px; bottom: 34px; }
+.stage .vars .cap-block { font-size: 25px; }
+.stage .vars .cap-subtitle { font-size: 23px; }
+.vars-can { margin-top: 44px; text-align: center; color: var(--fg); }
+.vars-can b { font: 800 32px/1 var(--f-display); }
+.vars-can ul { display: flex; justify-content: center; gap: 44px; margin: 22px 0 0; padding: 0; list-style: none; }
+.vars-can li { font: 500 28px/1 var(--f-sans); }
+.vars-can li::before { content: "✓ "; font-weight: 700; }
+.vars-note { position: absolute; left: 96px; bottom: 30px; margin: 0; font-size: 14px; }
