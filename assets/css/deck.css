@@ -417,3 +417,13 @@ body.presenter { overflow: hidden; background: #0c0d0f; color: #e8e9ee; font-fam
 .vp-how strong { font-weight: 900; }
 .stage .plans3 { margin-top: auto; margin-bottom: auto; }
 .dg-road { height: 340px; }
+
+/* the variants, side by side */
+.stage .variants { justify-content: center; padding-top: 52px; }
+.stage .variants .s-top { display: none; }
+.vars { display: flex; justify-content: center; gap: 28px; }
+.vars figure { margin: 0; width: 310px; text-align: center; }
+.vars figure.src { margin-right: 52px; }
+.vars img { display: block; width: 310px; height: 551px; object-fit: cover; border-radius: 22px; }
+.vars figcaption { margin-top: 20px; font: 800 30px/1 var(--f-display); color: var(--fg); }
+.vars-note { margin: 36px 0 0; text-align: center; font: 400 18px/1 var(--f-sans); color: var(--fg-3); }
