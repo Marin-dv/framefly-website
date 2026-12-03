@@ -427,3 +427,8 @@ body.presenter { overflow: hidden; background: #0c0d0f; color: #e8e9ee; font-fam
 .vars img { display: block; width: 310px; height: 551px; object-fit: cover; border-radius: 22px; }
 .vars figcaption { margin-top: 20px; font: 800 30px/1 var(--f-display); color: var(--fg); }
 .vars-note { margin: 36px 0 0; text-align: center; font: 400 18px/1 var(--f-sans); color: var(--fg-3); }
+.vars .var-frame { position: relative; }
+.stage .vars .vf-hook { left: 16px; right: 16px; bottom: 40px; font-size: 36px; }
+.stage .vars .cap-subtitle { font-size: 26px; }
+.stage .vars .cap-block { font-size: 29px; }
+.stage .vars .cap-subtitle .t { -webkit-box-decoration-break: clone; box-decoration-break: clone; }
