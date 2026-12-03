@@ -400,3 +400,5 @@ body.presenter { overflow: hidden; background: #0c0d0f; color: #e8e9ee; font-fam
 .stage .why:not(:has(.proof.in)) .persona { transform: translate(454px, -36px) scale(1.25); }
 .no-anim .why .persona { transition: none !important; }
 .stage .offer .vp { margin: auto 0; }
+.stage .offer { justify-content: center; }
+.stage .offer .vp-text { max-width: none; text-align: center; text-wrap: balance; }
