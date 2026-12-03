@@ -160,8 +160,8 @@ body.deck-body.idle, body.deck-body.idle * { cursor: none !important; }
 .lcore span { font: 600 13px/1.3 var(--f-sans); letter-spacing: 0.06em; text-transform: uppercase; color: rgba(18, 21, 10, 0.7); }
 .lback { position: absolute; left: -38px; top: 2px; width: 150px; font: 700 15px/1.3 var(--f-sans); color: var(--lime); }
 .loop-side { display: grid; gap: 30px; }
-.loop-side .back-note { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 18px; align-items: start; }
-.loop-side .back-note i { width: 54px; height: 6px; margin-top: 16px; border-radius: 3px; background: var(--lime); }
+.loop-side .back-note { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 18px; align-items: start; }
+.loop-side .back-note i { width: 18px; height: 18px; margin-top: 9px; border-radius: 5px; background: var(--lime); }
 .loop-side .back-note p { font: 400 25px/1.4 var(--f-sans); color: #b4b5bf; }
 .loop-side .back-note p strong { color: #f4f4f6; font-weight: 650; }
 .cost { display: grid; grid-template-columns: auto auto; gap: 14px 30px; align-items: baseline; padding: 26px 30px; border-radius: 24px; background: rgba(255, 255, 255, 0.05); box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.14); }
@@ -369,4 +369,3 @@ body.presenter { overflow: hidden; background: #0c0d0f; color: #e8e9ee; font-fam
 .stage .slide, .stage .slide.on, .stage .slide.past { transition: none; transform: none; }
 .s-top, .demo-bar .slate { visibility: hidden; }  /* hidden, not removed: the layouts keep their place */
 .hint { display: none; }
-.back-note i { width: 18px; height: 18px; border-radius: 5px; background: var(--lime); }
