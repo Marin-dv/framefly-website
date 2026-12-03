@@ -373,7 +373,7 @@ body.presenter { overflow: hidden; background: #0c0d0f; color: #e8e9ee; font-fam
 /* ───────── Diagrams, rendered with Mermaid (assets/img/pitch) ───────── */
 .dg { display: block; min-width: 0; min-height: 0; object-fit: contain; }
 .stage .loop-wrap { display: flex; flex-direction: column; gap: 22px; margin-top: 20px; }
-.dg-loop { width: 100%; height: 220px; }
+.dg-loop { width: 100%; height: 260px; }
 .stage .loop-wrap .loop-side { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 40px; align-items: start; }
 .dg-map { width: 900px; height: 540px; }
 .dg-market { width: 380px; height: 500px; }
