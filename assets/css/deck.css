@@ -394,3 +394,8 @@ body.presenter { overflow: hidden; background: #0c0d0f; color: #e8e9ee; font-fam
 .stage .wanted .ask li { grid-template-columns: 36px minmax(0, 1fr); font-size: 32px; color: #d6d7de; }
 .stage .wanted .ask li .icon { width: 28px; height: 28px; margin-top: 8px; }
 .stage .close { grid-template-columns: 1fr; }
+
+/* Léa first, large and centred; she moves to her column when the first proof arrives */
+.stage .why .persona { transition: transform 0.6s var(--ease); transform-origin: 50% 50%; position: relative; z-index: 1; }
+.stage .why:not(:has(.proof.in)) .persona { transform: translate(454px, -36px) scale(1.25); }
+.no-anim .why .persona { transition: none !important; }
