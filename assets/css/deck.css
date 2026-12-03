@@ -432,3 +432,4 @@ body.presenter { overflow: hidden; background: #0c0d0f; color: #e8e9ee; font-fam
 .stage .vars .cap-subtitle { font-size: 26px; }
 .stage .vars .cap-block { font-size: 29px; }
 .stage .vars .cap-subtitle .t { -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.stage .vars .vf-hook { background: none; box-shadow: none; padding: 0; }
