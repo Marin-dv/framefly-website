@@ -57,6 +57,13 @@ body.deck-body.idle, body.deck-body.idle * { cursor: none !important; }
 .s-lead strong { color: var(--fg); font-weight: 650; }
 .lbl { font: 600 13px/1.35 var(--f-sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--fg-3); }
 
+/* ───────── The cover ───────── */
+.slide.cover { justify-content: center; align-items: center; gap: 56px; }
+.cover-brand { display: flex; align-items: center; gap: 48px; }
+.cover-brand .mark-svg { width: 200px; height: 200px; }
+.stage .cover-brand h1 { font-size: 220px; text-transform: none; letter-spacing: -0.04em; color: #f4f4f6; }
+.cover > .lbl { color: #6f707a; font-size: 18px; }
+
 /* ───────── 1 · The hook ───────── */
 .slide.hook { justify-content: center; padding-top: 52px; }
 .hook-top { position: absolute; left: 96px; right: 96px; top: 52px; display: flex; justify-content: space-between; align-items: center; }
