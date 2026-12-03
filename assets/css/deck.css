@@ -383,3 +383,14 @@ body.presenter { overflow: hidden; background: #0c0d0f; color: #e8e9ee; font-fam
 .stage .target h3 { font-size: 38px; color: var(--lime); }
 .target p { margin-top: 18px; font: 400 26px/1.4 var(--f-sans); color: #d6d7de; }
 .dg-road { height: 300px; margin: auto 0; }
+
+/* what we are looking for, on its own slide */
+.slide.wanted { justify-content: center; }
+.stage .wanted .s-top { position: absolute; left: 96px; right: 96px; top: 52px; }
+.stage .wanted .ask { background: none; padding: 0; gap: 44px; }
+.stage .wanted .ask .lbl { font-size: 20px; }
+.stage .wanted .ask p { font-size: 96px; max-width: 1200px; }
+.stage .wanted .ask ul { gap: 20px; }
+.stage .wanted .ask li { grid-template-columns: 36px minmax(0, 1fr); font-size: 32px; color: #d6d7de; }
+.stage .wanted .ask li .icon { width: 28px; height: 28px; margin-top: 8px; }
+.stage .close { grid-template-columns: 1fr; }
