@@ -6,7 +6,7 @@ bare: yes
 robots: noindex, nofollow
 sitemap: no
 track: no
-head: <link rel="stylesheet" href="assets/css/pitch.css"><link rel="stylesheet" href="assets/css/deck.css?v=21">
+head: <link rel="stylesheet" href="assets/css/pitch.css"><link rel="stylesheet" href="assets/css/deck.css?v=22">
 -->
 
 <div class="viewport" data-viewport>
@@ -74,17 +74,17 @@ head: <link rel="stylesheet" href="assets/css/pitch.css"><link rel="stylesheet" 
   </aside>
 </section>
 
-<!-- Le marché : uniquement les chiffres de RevenueCat -->
+<!-- Le marché, large : ce que les apps dépensent pour gagner des utilisateurs -->
 <section class="slide night mkt" data-sec="1" data-label="Le marché" data-title="Marché">
-  <h2 class="sm">Léa fait partie d'environ<br><span class="mk">20 000 apps qui gagnent de l'argent.</span></h2>
-  <ol class="funnel">
-    <li><b>115 000</b><p>apps à abonnement<span>RevenueCat, State of Subscription Apps 2026</span></p></li>
-    <li class="f" data-f="1"><b>≈ 20 000</b><p>atteignent 1 000 $ de revenu par mois<span>17,3 %, même étude</span></p></li>
-  </ol>
+  <h2 class="sm">Les apps paient<br><span class="mk">pour trouver leurs utilisateurs.</span></h2>
+  <div class="spend">
+    <div><b>53 Md$</b><p>dépensés en 2025 par les apps hors jeux pour acquérir des utilisateurs, <strong>+18 % en un an</strong>.</p><span class="lbl">AppsFlyer, 10 déc. 2025</span></div>
+    <div class="f" data-f="1"><b>115 000+</b><p>apps à abonnement, comme celle de Léa.</p><span class="lbl">RevenueCat, State of Subscription Apps 2026</span></div>
+  </div>
   <span class="s-num"></span>
   <aside class="notes">
-    <p>« RevenueCat suit plus de 115 000 apps à abonnement. » Clic : « 17 % atteignent 1 000 dollars par mois : environ 20 000 apps qui ont de quoi investir pour grandir. »</p>
-    <p><strong>Si le jury creuse :</strong> 17,3 % est la part des nouvelles apps qui atteignent ce seuil en deux ans ; nous l'appliquons à l'ensemble, c'est un ordre de grandeur. Aucune étude ne dit combien paient de la pub vidéo.</p>
+    <p>« En 2025, les apps hors jeux ont dépensé 53 milliards de dollars pour trouver des utilisateurs, 18 % de plus qu'un an plus tôt. » Clic : « Et il y a plus de 115 000 apps à abonnement, comme celle de Léa. »</p>
+    <p><strong>Si le jury creuse :</strong> les 53 milliards sont une estimation d'AppsFlyer, toutes régies confondues, pas seulement Meta et TikTok, et pas seulement la vidéo. C'est la dépense des apps, pas notre revenu possible.</p>
   </aside>
 </section>
 
@@ -105,7 +105,7 @@ head: <link rel="stylesheet" href="assets/css/pitch.css"><link rel="stylesheet" 
 </section>
 
 <!-- La boucle : le contexte avant de montrer l'outil -->
-<section class="slide night" data-sec="2" data-label="Comment ça marche" data-title="La boucle de rétroaction">
+<section class="slide night loopslide" data-sec="2" data-label="Comment ça marche" data-title="La boucle de rétroaction">
   <h2 class="sm">Une boucle qui apprend<br><span class="mk">à chaque test.</span></h2>
   <div class="loop-wrap">
     <img class="dg dg-loop" src="assets/img/pitch/loop.png" alt="Envoi, variantes, test Meta et mesure, budget déplacé, nouvelle boucle">
@@ -158,10 +158,7 @@ head: <link rel="stylesheet" href="assets/css/pitch.css"><link rel="stylesheet" 
     <div class="co f" data-f="2"><span class="lbl">En CO₂, pour une image générée</span><b>≈ 0,3 g</b><p>soit 1,5 m en voiture</p></div>
   </div>
   <div class="co-tools"><span class="lbl">Nos outils</span><div class="stack"><span>Claude Opus 5.5</span><span>fal.ai</span><span>Meta Marketing API</span><span>RevenueCat</span><span>bandit multi-bras</span></div></div>
-  <div class="co-how">
-    <p><strong>Le calcul en $ :</strong> tarif public de fal.ai pour une image verticale 1024 × 1536 en haute qualité (GPT Image 2.5, 7 oct. 2026) : 0,041 $. Hors voix et rendu.</p>
-    <p><strong>Le calcul en CO₂ :</strong> 2 282 J par image (MIT Technology Review, 2025) = 0,63 Wh, × 475 g de CO₂ par kWh (moyenne mondiale) = 0,3 g. Une voiture thermique : 218 g par km (ADEME).</p>
-  </div>
+  
   <span class="s-num"></span>
   <aside class="notes">
     <p>« Chez un monteur, une vidéo coûte 100 à 200 dollars. » Clic : « Chez nous, une image générée coûte environ 4 centimes. » Clic : « Et une image générée, c'est environ 0,3 gramme de CO₂, un mètre et demi en voiture. »</p>
