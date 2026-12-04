@@ -446,5 +446,5 @@ body.presenter { overflow: hidden; background: #0c0d0f; color: #e8e9ee; font-fam
 .vars-can li::before { content: "✓ "; font-weight: 700; }
 .vars-note { position: absolute; left: 96px; bottom: 30px; margin: 0; font-size: 14px; }
 
-/* no half-height highlighter: on light slides the second part of a title is simply a deep green */
-.stage .slide:not(.night):not(.acid) .mk { background: none; color: #5b7a0c; padding: 0; margin: 0; }
+/* no half-height highlighter: on light slides the second part of a title is simply the text colour, in the lighter weight */
+.stage .slide:not(.night):not(.acid) .mk { background: none; color: var(--fg); padding: 0; margin: 0; }
