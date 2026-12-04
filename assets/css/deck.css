@@ -486,6 +486,9 @@ body.presenter { overflow: hidden; background: #0c0d0f; color: #e8e9ee; font-fam
 .spend b { display: block; font: 800 128px/1 var(--f-sans); letter-spacing: -0.03em; white-space: nowrap; }
 .spend > div:first-child b { color: var(--lime); }
 .spend p { margin: 28px 0 16px; font-size: 30px; line-height: 1.4; max-width: 600px; }
+.spend.three { grid-template-columns: repeat(3, 1fr); gap: 70px; }
+.spend.three b { font-size: 112px; }
+.mkt .basis { margin: 0; font-size: 20px; line-height: 1.5; opacity: .65; }
 
 /* loop: diagram and note in the middle of the page */
 .stage .loopslide .loop-wrap { margin: auto 0; gap: 54px; }
