@@ -29,7 +29,7 @@
 <link rel="preload" href="assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
 <script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("framefly.site.theme")}catch(e){}if(t!=="dark")t="light";d.setAttribute("data-theme",t);d.classList.add("js")})()</script>
-<link rel="stylesheet" href="assets/css/pitch.css"><link rel="stylesheet" href="assets/css/deck.css?v=20">
+<link rel="stylesheet" href="assets/css/pitch.css"><link rel="stylesheet" href="assets/css/deck.css?v=21">
 
 </head>
 <body>
@@ -178,14 +178,17 @@
   <h2 class="sm">Ce que coûte<br><span class="mk">une variante.</span></h2>
   <div class="co-grid">
     <div class="co"><span class="lbl">Avant, chez un monteur</span><b class="them">100 à 200 $</b><p>par vidéo</p></div>
-    <div class="co f" data-f="1"><span class="lbl">Avec Framefly</span><b>0,05 à 0,40 $</b><p>par variante, coûts mesurés</p></div>
+    <div class="co f" data-f="1"><span class="lbl">Avec Framefly</span><b>≈ 0,04 $</b><p>par image générée</p></div>
     <div class="co f" data-f="2"><span class="lbl">En CO₂, pour une image générée</span><b>≈ 0,3 g</b><p>soit 1,5 m en voiture</p></div>
   </div>
   <div class="co-tools"><span class="lbl">Nos outils</span><div class="stack"><span>Claude Opus 5.5</span><span>fal.ai</span><span>Meta Marketing API</span><span>RevenueCat</span><span>bandit multi-bras</span></div></div>
-  <p class="co-src">Estimation CO₂ : 2 282 J par image (MIT Technology Review, 2025), électricité moyenne mondiale ; voiture thermique (ADEME).</p>
+  <div class="co-how">
+    <p><strong>Le calcul en $ :</strong> tarif public de fal.ai pour une image verticale 1024 × 1536 en haute qualité (GPT Image 2.5, 7 oct. 2026) : 0,041 $. Hors voix et rendu.</p>
+    <p><strong>Le calcul en CO₂ :</strong> 2 282 J par image (MIT Technology Review, 2025) = 0,63 Wh, × 475 g de CO₂ par kWh (moyenne mondiale) = 0,3 g. Une voiture thermique : 218 g par km (ADEME).</p>
+  </div>
   <span class="s-num"></span>
   <aside class="notes">
-    <p>« Chez un monteur, une vidéo coûte 100 à 200 dollars. » Clic : « Chez nous, une variante coûte entre 5 et 40 centimes. » Clic : « Et une image générée, c'est environ 0,3 gramme de CO₂, un mètre et demi en voiture. »</p>
+    <p>« Chez un monteur, une vidéo coûte 100 à 200 dollars. » Clic : « Chez nous, une image générée coûte environ 4 centimes. » Clic : « Et une image générée, c'est environ 0,3 gramme de CO₂, un mètre et demi en voiture. »</p>
     <p><strong>Question impact environnemental, réponse prête :</strong> « Une image générée, c'est environ 0,3 g de CO₂. Dix variantes, quelques grammes, moins de 20 mètres en voiture. Ce qui coûte cher, c'est de générer de la vidéo : environ 2 km en voiture pour 5 secondes. C'est pourquoi on modifie de petits éléments au lieu de régénérer toute la vidéo, et seulement dix variantes, pas des centaines. »</p>
     <p><strong>Limites à connaître :</strong> mesure faite sur un modèle d'image ouvert (Stable Diffusion 3 Medium), les modèles plus gros consomment sans doute plus. Hors texte, voix, rendu, entraînement et fabrication des serveurs.</p>
   </aside>
@@ -320,7 +323,7 @@
     <div class="cell c-ua"><h4>Avantage déloyal</h4><ul><li>Mesure jusqu'à l'abonné (RevenueCat)</li><li>Les résultats de tests s'accumulent par app</li><li>Pipeline de rendu déjà construit</li></ul></div>
     <div class="cell c-ch"><h4>Canaux</h4><ul><li>Communautés de fondateurs (X, Reddit, Indie Hackers)</li><li>Agences multi-apps</li><li>Bouche-à-oreille des premiers utilisateurs, SEO</li></ul></div>
     <div class="cell c-cs"><h4>Segments</h4><ul><li><strong>Éditeurs d'apps à abonnement</strong> qui achètent déjà de la pub vidéo</li><li><strong>Premiers clients :</strong> fondateurs solo et petites équipes, comme YaMoinsCher</li></ul></div>
-    <div class="cell c-co"><h4>Structure de coûts</h4><p>IA et calcul (0,05 à 0,40 $ par variante) · hébergement · acquisition · salaires à partir de 2028</p></div>
+    <div class="cell c-co"><h4>Structure de coûts</h4><p>IA et calcul (≈ 0,04 $ par image générée) · hébergement · acquisition · salaires à partir de 2028</p></div>
     <div class="cell c-re"><h4>Sources de revenus</h4><p>Abonnement 29, 79 ou 199 € par mois · sur-mesure au-dessus · 0 % de commission sur la pub</p></div>
   </div>
   <span class="s-num"></span>
