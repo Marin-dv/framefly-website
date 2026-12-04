@@ -29,7 +29,7 @@
 <link rel="preload" href="assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
 <script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("framefly.site.theme")}catch(e){}if(t!=="dark")t="light";d.setAttribute("data-theme",t);d.classList.add("js")})()</script>
-<link rel="stylesheet" href="assets/css/pitch.css"><link rel="stylesheet" href="assets/css/deck.css?v=17">
+<link rel="stylesheet" href="assets/css/pitch.css"><link rel="stylesheet" href="assets/css/deck.css?v=18">
 
 </head>
 <body>
@@ -98,19 +98,18 @@
   </aside>
 </section>
 
-<!-- Le marché : Léa n'est pas seule -->
-<section class="slide night market" data-sec="1" data-label="Le marché" data-title="Marché">
-  <div class="mk-size">
-    <p class="mk-lead">L'app de Léa fait partie de</p>
-    <p class="mk-n">115&nbsp;000<small>+</small></p>
-    <p class="mk-unit">apps à abonnement.</p>
-    <p class="mk-focus f" data-f="1">Nous visons d'abord celles qui ont besoin d'une personne à l'écran&nbsp;: refaire une vidéo veut dire la retourner.</p>
-    <span class="lbl">Apps suivies par RevenueCat · State of Subscription Apps 2026</span>
-  </div>
+<!-- Le marché : l'estimation, étape par étape -->
+<section class="slide night mkt" data-sec="1" data-label="Le marché" data-title="Marché">
+  <h2 class="sm">Léa fait partie d'environ<br><span class="mk">5 000 apps comme la sienne.</span></h2>
+  <ol class="funnel">
+    <li><b>115 000</b><p>apps à abonnement<span>suivies par RevenueCat, 2026</span></p></li>
+    <li class="f" data-f="1"><b>≈ 20 000</b><p>gagnent assez pour payer de la pub<span>17 % atteignent 1 000 $ par mois</span></p></li>
+    <li class="f" data-f="2"><b>≈ 5 000</b><p>petits éditeurs qui paient de la pub vidéo<span>notre hypothèse : 1 sur 4</span></p></li>
+  </ol>
   <span class="s-num"></span>
   <aside class="notes">
-    <p>« Léa n'est pas seule : RevenueCat suit à lui seul plus de 115 000 apps à abonnement. » Clic : « Nous visons d'abord celles qui ont besoin d'une personne à l'écran, comme le fitness. Là, refaire une vidéo veut dire la retourner. »</p>
-    <p>Si on demande combien sont dans ce cas : nous n'avons pas de chiffre sourcé. 115 000 est un nombre d'apps, pas d'éditeurs.</p>
+    <p>« On part des 115 000 apps à abonnement suivies par RevenueCat. » Clic : « Environ une sur six atteint 1 000 dollars par mois, de quoi payer de la pub. » Clic : « Nous faisons l'hypothèse qu'une sur quatre est une petite équipe qui paie de la pub vidéo : environ 5 000 apps. »</p>
+    <p><strong>Si le jury creuse :</strong> c'est un ordre de grandeur. Le 17 % porte sur les nouvelles apps dans leurs deux premières années, appliqué ici à toutes. Le « 1 sur 4 » est une hypothèse, à vérifier dans la bibliothèque publicitaire de Meta. RevenueCat ne couvre pas toutes les apps.</p>
   </aside>
 </section>
 
@@ -137,15 +136,13 @@
     <img class="dg dg-loop" src="assets/img/pitch/loop.png" alt="Envoi, variantes, test Meta et mesure, budget déplacé, nouvelle boucle">
     <div class="loop-side">
       <div class="back-note f" data-f="1"><i></i><p><strong>La nouvelle boucle :</strong> on retient ce qui marche bien pour cette audience, et les variantes suivantes partent de là.</p></div>
-      <div class="cost f" data-f="2"><b>0,05 à 0,40 $</b><span>par variante produite par Framefly, coûts mesurés</span><b class="them">100 à 200 $</b><span>par vidéo chez un monteur</span></div>
     </div>
   </div>
   <span class="s-num"></span>
   <aside class="notes">
-    <p><strong>Voix : Marin.</strong> Deux clics.</p>
+    <p><strong>Voix : Marin.</strong> Un clic.</p>
     <p>« Framefly, c'est une boucle en cinq étapes. L'envoi de la vidéo, les variantes, le test sur Meta et la mesure pour trouver celle qui marche le mieux, le budget déplacé vers les gagnantes, puis une nouvelle boucle. »</p>
     <p>Clic 1 : « À chaque boucle, on comprend ce qui marche pour cette audience, et la série suivante part de là. Plus Léa teste, plus Framefly connaît son app. C'est notre avantage, il grandit avec chaque test. »</p>
-    <p>Clic 2 : « Et c'est possible parce qu'une variante nous coûte entre 5 et 40 centimes. Ce sont des coûts mesurés. Un monteur, c'est 100 à 200 dollars. »</p>
   </aside>
 </section>
 
@@ -165,6 +162,24 @@
   <span class="s-num"></span>
   <aside class="notes">
     <p>« Concrètement, voici ce que ça donne : à gauche votre vidéo, à droite des variantes créées par l'IA. La personne reste, le décor change. »</p>
+  </aside>
+</section>
+
+<!-- Ce que coûte une variante : argent, CO2, outils -->
+<section class="slide night price-co2" data-sec="2" data-label="Coût et impact" data-title="Coût et impact">
+  <h2 class="sm">Ce que coûte<br><span class="mk">une variante.</span></h2>
+  <div class="co-grid">
+    <div class="co"><span class="lbl">Avant, chez un monteur</span><b class="them">100 à 200 $</b><p>par vidéo</p></div>
+    <div class="co f" data-f="1"><span class="lbl">Avec Framefly</span><b>0,05 à 0,40 $</b><p>par variante, coûts mesurés</p></div>
+    <div class="co f" data-f="2"><span class="lbl">En CO₂, pour une image générée</span><b>≈ 0,3 g</b><p>soit 1,5 m en voiture</p></div>
+  </div>
+  <div class="co-tools"><span class="lbl">Nos outils</span><div class="stack"><span>Claude Opus 5.5</span><span>fal.ai</span><span>Meta Marketing API</span><span>RevenueCat</span><span>bandit multi-bras</span></div></div>
+  <p class="co-src">Estimation CO₂ : 2 282 J par image (MIT Technology Review, 2025), électricité moyenne mondiale ; voiture thermique (ADEME).</p>
+  <span class="s-num"></span>
+  <aside class="notes">
+    <p>« Chez un monteur, une vidéo coûte 100 à 200 dollars. » Clic : « Chez nous, une variante coûte entre 5 et 40 centimes. » Clic : « Et une image générée, c'est environ 0,3 gramme de CO₂, un mètre et demi en voiture. »</p>
+    <p><strong>Question impact environnemental, réponse prête :</strong> « Une image générée, c'est environ 0,3 g de CO₂. Dix variantes, quelques grammes, moins de 20 mètres en voiture. Ce qui coûte cher, c'est de générer de la vidéo : environ 2 km en voiture pour 5 secondes. C'est pourquoi on modifie de petits éléments au lieu de régénérer toute la vidéo, et seulement dix variantes, pas des centaines. »</p>
+    <p><strong>Limites à connaître :</strong> mesure faite sur un modèle d'image ouvert (Stable Diffusion 3 Medium), les modèles plus gros consomment sans doute plus. Hors texte, voix, rendu, entraînement et fabrication des serveurs.</p>
   </aside>
 </section>
 
